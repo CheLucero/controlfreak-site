@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control Freak — for OpenEVSE · Support</title>
+<style>
+  :root {
+    --ink: #1B2430;
+    --muted: #5B6675;
+    --accent: #0891B2;
+    --accent-deep: #0B3D6E;
+    --ground: #FAFBFC;
+    --rule: #E3E8EE;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink); background: var(--ground); line-height: 1.6;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 56px 24px 96px; }
+  .brand { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; }
+  h1 { font-size: 32px; letter-spacing: -0.02em; }
+  .subtitle { color: var(--accent); font-weight: 600; font-size: 17px; }
+  .tagline { color: var(--muted); font-size: 17px; margin: 12px 0 40px; max-width: 55ch; }
+  h2 {
+    font-size: 20px; letter-spacing: -0.01em; margin: 44px 0 12px;
+    padding-top: 28px; border-top: 1px solid var(--rule);
+  }
+  p, li { color: var(--ink); font-size: 16px; }
+  p + p { margin-top: 12px; }
+  ul { padding-left: 22px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  dt { font-weight: 600; margin-top: 18px; }
+  dd { color: var(--muted); margin: 4px 0 0; }
+  .note {
+    background: #EDF6F9; border-left: 3px solid var(--accent);
+    padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 16px 0;
+    color: var(--accent-deep); font-size: 15px;
+  }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><h1>Control Freak</h1><span class="subtitle">for OpenEVSE</span></div>
+  <p class="tagline">An iPhone app for monitoring and controlling an OpenEVSE charging
+  station over your local Wi-Fi network — live charging status, start/stop control,
+  energy limits, smart-charge scheduling, and session history.</p>
+
+  <div class="note">All of the app's data stays on your phone and your local network.
+  There are no accounts, no cloud service, and nothing is collected. See the
+  <a href="privacy.html">privacy policy</a>.</div>
+
+  <h2>Getting started</h2>
+  <ul>
+    <li>Your OpenEVSE charger and your iPhone must be on the same Wi-Fi network.</li>
+    <li>Open <strong>Settings</strong> in the app and scan for chargers — most are found
+        automatically. If not, enter the charger's address manually
+        (e.g. <code>openevse.local</code> or its IP address).</li>
+    <li>iOS will ask for <strong>Local Network</strong> permission on your first scan.
+        The app cannot find your charger without it. If you declined it, re-enable it in
+        iOS Settings → Apps → Control Freak.</li>
+    <li>No charger yet? Tap <strong>Try the Demo Charger</strong> on the Home screen to
+        explore every feature with a simulated charger.</li>
+  </ul>
+
+  <h2>Frequently asked</h2>
+  <dl>
+    <dt>The app can't find my charger.</dt>
+    <dd>Confirm the charger's Wi-Fi is set up (it should be reachable at
+        http://openevse.local in a browser on the same network), confirm your phone is on
+        the same network — not cellular or a guest network — and check that Local Network
+        permission is granted to the app.</dd>
+    <dt>Does this work with chargers other than OpenEVSE?</dt>
+    <dd>No. Control Freak is built specifically for the open-source OpenEVSE / OpenEVSE
+        WiFi firmware. It is an independent app and is not affiliated with or endorsed by
+        OpenEVSE LLC.</dd>
+    <dt>Does the app work away from home?</dt>
+    <dd>The app talks directly to the charger over your local network, so control requires
+        being on that network (or a VPN into it).</dd>
+    <dt>Why does charging continue past my energy limit?</dt>
+    <dd>It shouldn't — if you see this, please report it with your firmware version
+        (shown in the OpenEVSE web interface) so it can be investigated.</dd>
+  </dl>
+
+  <h2>Contact</h2>
+  <p>Questions, bug reports, and feature requests:
+     <a href="mailto:lex.lucero@gmail.com?subject=Control%20Freak%20support">lex.lucero@gmail.com</a></p>
+  <p>Please include your iOS version, app version, and OpenEVSE firmware version when
+     reporting a problem.</p>
+
+  <footer>
+    <p>Control Freak is an independent project. “OpenEVSE” is a trademark of OpenEVSE LLC;
+    its use here describes compatibility only. · <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</div>
+</body>
+</html>
